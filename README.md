@@ -67,4 +67,4 @@ STM32CubeMX for configuration
 
 IAR Embedded Workbench for compiling
 
-📽️Working demo video available on YouTube:https://youtube.com/@ellislearningjourney?si=BwUaMJ2tFr43R_uL
+📽️Working demo video available on : https://youtu.be/snSxL7nFiOk
